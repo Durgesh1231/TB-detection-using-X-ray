@@ -1,0 +1,1 @@
+TB Detection using X-ray Images employs deep learning to identify tuberculosis from chest X-rays. It uses CNN-based image classification to detect infected lungs accurately, assisting early diagnosis and improving medical decision-making.
